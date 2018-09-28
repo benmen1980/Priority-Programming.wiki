@@ -1,3 +1,4 @@
+All variables that are passed from one company to the other must prefixed with :GLOBAL.MYVAR
 :ROYY_ENV = 'a081117';
 SELECT SQL.ENV INTO :ROYY_ORIGENV FROM DUMMY;
 SELECT SQL.ENV INTO :PAR1 FROM DUMMY;
